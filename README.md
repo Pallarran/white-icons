@@ -20,6 +20,7 @@ Referenced as:
 | `horizon.png` | `horizon`, `horizon-db`, `horizon-jobs` |
 | `talos.png` | `talos`, `talos-voice`, `speaches` |
 | `chronicle.png` | `adventurers-chronicle`, `adventurers-chronicle-db` |
+| `guildhall-pip.png` | `guildhall-pip` (Pip Harrow, the Hearth's apprentice) |
 
 Square PNGs on transparency, so each one sits on Unraid's page rather than in a
 box of its own. Three are 512 × 512; `horizon.png` is 332 × 332, because the
